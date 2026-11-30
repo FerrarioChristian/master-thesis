@@ -126,8 +126,3 @@ The implementation accompanying this thesis is published as an open-source proje
 > **Master's Thesis — Completed & Defended.**
 > Officially submitted and defended for the Master of Science in Computer Science at the University of Milano-Bicocca. Preserved for academic citation and portfolio reference.
 
----
-
-## License
-
-The written dissertation, research contents, and presentation slides are protected by copyright © Christian Ferrario, Università degli Studi di Milano-Bicocca. All rights reserved.
